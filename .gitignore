@@ -1,0 +1,17 @@
+# secrets: API keys live in keys/.env
+.env
+keys/
+
+# local environment and tool caches
+.venv/
+.idea/
+.pytest_cache/
+__pycache__/
+*.pyc
+.DS_Store
+
+# scraped data and trained models stay local (Carousell terms; seller data)
+data/*
+!data/.gitkeep
+models/*
+!models/.gitkeep
